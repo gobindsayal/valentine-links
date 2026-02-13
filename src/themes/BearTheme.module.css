@@ -1,0 +1,98 @@
+/* BearTheme – converted from themes/bear-react */
+
+.wrapper {
+  display: flex;
+  font-size: large;
+  font-family: "Times New Roman", Times, serif;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px 16px;
+  background: linear-gradient(135deg, #fff0f5, #ffe4e9);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+}
+
+.bearImage {
+  width: min(400px, 80vw);
+  height: auto;
+  max-height: 240px;
+  object-fit: contain;
+}
+
+.textContainer {
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  padding: 0 8px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.yesButton {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: #a7efb8;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, font-size 0.3s;
+}
+
+.yesButton:hover {
+  background-color: #4f7457;
+}
+
+.noButton {
+  background-color: #c90d0d;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.noButton:hover {
+  background-color: #c82333;
+}
+
+.message {
+  font-size: clamp(1rem, 3.5vw, 1.25rem);
+  line-height: 1.8;
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 12px 20px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+}
+
+.fromText {
+  font-size: clamp(1.1rem, 3.5vw, 1.35rem);
+  margin-top: 0.75rem;
+  font-style: italic;
+  color: #c90d0d;
+}
