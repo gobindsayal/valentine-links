@@ -49,6 +49,12 @@ Two interactive theme components live in `src/themes/`:
 
 These use CSS Modules for scoped styling and are client components with local state only.
 
+New interactive themes are registered in `src/themes/index.ts` (a `THEMES` map keyed by theme name). Each theme component receives `{ to, from, message, songUrl }` props.
+
+### Validation Constraints
+
+Client-side (`/create`): names max 30 chars, message max 200 chars. Server-side (`/api/confirm`): names max 100, message max 2000, theme must be in `themeKeys`, song URL validated against Spotify/YouTube whitelist.
+
 ### Key Libraries
 
 - `src/lib/supabase.ts` / `src/lib/razorpay.ts` — singleton clients
@@ -57,7 +63,7 @@ These use CSS Modules for scoped styling and are client components with local st
 
 ### Database
 
-Single `valentines` table (see `supabase-schema.sql`): slug, recipient, sender, message, song_url, theme, razorpay IDs, amount_paise, created_at. Indexed on slug.
+Single `valentines` table: slug, recipient, sender, message, song_url, theme, razorpay IDs, amount_paise, created_at. Indexed on slug. Note: `supabase-schema.sql` is outdated (uses `valentine_pages` with different columns) — the actual table schema is defined by what `/api/confirm` inserts.
 
 ### Import Alias
 
